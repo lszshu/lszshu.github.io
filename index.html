@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shuzhen Li</title>
+<meta name="description" content="Shuzhen Li, PhD student at Princeton University working on language model pretraining, architectures and agents.">
+<script>
+  // Set the theme before first paint to avoid a flash.
+  document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark';
+</script>
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-row">
+    <a class="nav-name" href="#top">Shuzhen Li</a>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#news">News</a>
+      <button id="theme" type="button" aria-label="Switch between light and dark"></button>
+    </nav>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+
+  <section class="hero">
+    <div>
+      <h1>Shuzhen Li</h1>
+      <p>
+        I am a second-year PhD student in Electrical and Computer Engineering at Princeton University, advised by
+        Prof. <a href="https://mwang.princeton.edu/">Mengdi Wang</a> and
+        Prof. <a href="https://www.cs.princeton.edu/~li/">Kai Li</a>.
+        I received my bachelor's degree in Computer Science from Tsinghua University (Yao Class).
+      </p>
+      <p>
+        I work on pretraining and architectures for language models, and on LLM agents. I am interested in how to make
+        models deeper without adding parameters, how they can keep learning from their context, and why they sometimes
+        lose track of what is already in it.
+      </p>
+      <div class="links">
+        <a href="mailto:shuzhenli@princeton.edu">Email</a>
+        <a href="https://scholar.google.com/citations?user=1n_jYsEAAAAJ&amp;hl=en">Scholar</a>
+        <a href="https://github.com/lszshu">GitHub</a>
+        <a href="https://x.com/ShuzhenLieee">X</a>
+        <a href="https://www.linkedin.com/in/shuzhen-li-984959383/">LinkedIn</a>
+      </div>
+    </div>
+    <img class="photo" src="figures/photo.jpg" alt="Shuzhen Li" width="690" height="690">
+  </section>
+
+  <section id="work">
+    <div class="section-head">
+      <h2>Selected Work</h2>
+      <a class="pill" href="https://scholar.google.com/citations?user=1n_jYsEAAAAJ&amp;hl=en&amp;view_op=list_works&amp;sortby=pubdate">Full list</a>
+    </div>
+    <p class="note">* equal contribution</p>
+
+    <article class="paper">
+      <img src="figures/deeploop.png" alt="Two shared Transformer blocks applied in a loop for R rounds">
+      <div>
+        <h3><a href="https://arxiv.org/abs/2607.13491">DeepLoop: Depth Scaling for Looped Transformers</a></h3>
+        <p class="authors"><b>Shuzhen Li</b>, Yifan Zhang, Jiacheng Guo, Quanquan Gu, Mengdi Wang</p>
+        <p class="meta"><span class="venue">arXiv 2026</span><a href="https://arxiv.org/abs/2607.13491">paper</a><a href="https://github.com/lszshu/DeepLoop">code</a></p>
+      </div>
+    </article>
+
+    <article class="paper">
+      <img src="figures/ssdatabench.jpg" alt="Heatmap of average pass rates by model, pattern type and dataset">
+      <div>
+        <h3><a href="https://doi.org/10.1073/pnas.2538145123">Evaluating the Statistical Realism of LLM-Generated Social Science Data</a></h3>
+        <p class="authors">Yueqi Xie, Lemeng Liang, <b>Shuzhen Li</b>, Yifu Lu, Zhiwen Xiao, Mengdi Shi, Junming Huang, Mengdi Wang, Yu Xie</p>
+        <p class="meta"><span class="venue venue-pub">PNAS 2026</span><a href="https://doi.org/10.1073/pnas.2538145123">paper</a></p>
+      </div>
+    </article>
+
+    <article class="paper">
+      <img src="figures/sleepnetzero.png" alt="SleepNetZero pipeline: data sources, component extraction and generalization">
+      <div>
+        <h3><a href="https://doi.org/10.1145/3699743">SleepNetZero: Zero-Burden Zero-Shot Reliable Sleep Staging with Neural Networks Based on Ballistocardiograms</a></h3>
+        <p class="authors"><b>Shuzhen Li*</b>, Yuxin Chen*, Xuesong Chen, Ruiyang Gao, Yupeng Zhang, Chao Yu, Yunfei Li, Ziyi Ye, Weijun Huang, Hongliang Yi, Yue Leng, Yi Wu</p>
+        <p class="meta"><span class="venue venue-pub">IMWUT 2024</span><a href="https://doi.org/10.1145/3699743">paper</a><a href="https://arxiv.org/abs/2410.22646">arXiv</a></p>
+      </div>
+    </article>
+  </section>
+
+  <section id="news">
+    <h2>News</h2>
+    <!-- tabindex lets keyboard users scroll the box -->
+    <ul class="news" tabindex="0" aria-label="News">
+      <li><time datetime="2026-08">2026.08</time><span>Introducing <a href="https://arxiv.org/abs/2608.27763">Fast Weight Attention</a>, a family of fast-weight update rules for continual learning! [<a href="https://github.com/yifanzhang-pro/fast-weight-attention">code</a>]</span></li>
+      <li><time datetime="2026-07">2026.07</time><span>Introducing <a href="https://arxiv.org/abs/2607.13491">DeepLoop</a>, a depth scaling rule for looped Transformers! [<a href="https://github.com/lszshu/DeepLoop">code</a>]</span></li>
+      <li><time datetime="2026-07">2026.07</time><span>Introducing <a href="https://github.com/lszshu/Retrieval-Induced-Forgetting">Retrieval-Induced Forgetting in LLMs</a>, a reproducible failure mode and a verified fix, at the ICML 2026 Workshop on Failure Modes of Agentic AI!</span></li>
+      <li><time datetime="2026-05">2026.05</time><span>Introducing <a href="https://doi.org/10.1073/pnas.2538145123">SSDataBench</a>, a benchmark for the statistical realism of LLM-generated social science data, published in PNAS!</span></li>
+      <li><time datetime="2026-05">2026.05</time><span>Joined Amazon in Seattle as an Applied Scientist Intern.</span></li>
+      <li><time datetime="2025-09">2025.09</time><span>Started my PhD at Princeton.</span></li>
+      <li><time datetime="2024-11">2024.11</time><span>Introducing <a href="https://doi.org/10.1145/3699743">SleepNetZero</a>, a zero-burden, zero-shot approach to sleep staging from ballistocardiograms, published in PACM IMWUT!</span></li>
+      <li><time datetime="2024-05">2024.05</time><span>Introducing <a href="https://drm-rl.github.io/">DrM</a>, a visual reinforcement learning method that minimizes the dormant ratio. ICLR 2024 spotlight!</span></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="wrap">© 2026 Shuzhen Li</footer>
+
+<script>
+  const root = document.documentElement, btn = document.getElementById('theme');
+  const label = () => { btn.textContent = root.dataset.theme === 'dark' ? '🌙' : '☀️'; };
+  btn.addEventListener('click', () => {
+    root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    localStorage.setItem('theme', root.dataset.theme);
+    label();
+  });
+  label();
+</script>
+</body>
+</html>
